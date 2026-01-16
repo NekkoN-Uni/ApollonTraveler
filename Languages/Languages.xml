@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!-- &#xD; : Carriage return (Corsor goes back to the beninging of the line) NOT NECCESARY
+&#xA; ; Line Feed (line break)
+-->
+
+<languages>
+	<German>
+		<string name="settings">Einstellungen</string>
+		<string name="green">Grün</string>
+		<string name="start">Hallo Spieler!&#xA; Bei dem LKW vor dir fehlen noch ein paar wichtige Teile.&#xA;Kannst du mir dabei helfen, die fehlenden Sachen hinzuzufügen?</string>
+		<string name="accept">Kunden helfen</string>
+		<string name="decline">Lieber LKW erkunden</string>
+		<string name="introduction">Alles klar, vielen Dank dir&#xA;Hinter dir siehst du eine Liste mit den benötigten Teilen&#xA;Rechts vom Tresen sind Regale, in denen die benötigten Teile gelagert sind</string>
+		<string name="installationStart">Ich habe im Lager alle Teile gefunden und kann sie auch gleich in den LKW einbauen.</string>
+		<string name="explanation">Und was jetzt?&#xA;Die benötigten Teile kannst du nun in den LKW links von dir einbauen&#xA;Dafür musst du mit dem Controller auf das Teil zeigen und kannst dann mit dem hinteren Trigger am Controller das Teil aufheben. Wenn du das Teil an die richtige Stelle gebracht, kannst du das Teil dort ebenalls über den hinteren Trigger platzieren</string>
+		<string name="next">Weiter</string>
+		<string name="endGame">Spiel beendet</string>
+		<string name="restart">Neu starten</string>
+		<string name="discover">Entdecken</string>
+		<string name="tutorial_title">Tutorial</string>
+		<string name="tutorial_description">Hier findest du eine kurze Übersicht für die Bedienung der Controller. Bei Fragen an das Personal wenden.</string>
+	</German>
+	
+	<English>
+		<string name="settings">Settings</string>
+		<string name="green">Green</string>
+		<string name="start">Hello Player!&#xA;The truck behind you is missing a few key items. &#xA;Woud you like the help me add them to the truck?</string>
+		<string name="accept">Help</string>
+		<string name="decline">Just look around</string>
+		<string name="introduction">Thank you very much!&#xA;Behind you there is a list with the necessary parts&#xA;The parts are located in the shelves to the right of the counter</string>
+		<string name="installationStart">I found all the parts in the warehouse and can install them in the truck straight away.</string>
+		<string name="explanation">And now? You need to place the parts in the right place&#xA;Just pick the part with the rear trigger and place it in the corresponding space with another push on the rear trigger</string>
+		<string name="next">Next</string>
+		<string name="endGame">Game has ended&#xA;Please return to the counter</string>
+		<string name="restart">Restart</string>
+		<string name="discover">Discover</string>
+		<string name="tutorial_title">Tutorial</string>
+		<string name="tutorial_description">Here you can find a short overview over the controls. If you have any further questions just ask our staff.</string>
+	</English>
+</languages>

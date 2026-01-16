@@ -1,0 +1,96 @@
+{
+    "name": "CarControler",
+    "maps": [
+        {
+            "name": "Car",
+            "id": "77b44064-2c54-4c76-bb22-65d62a1397f0",
+            "actions": [
+                {
+                    "name": "Lenken",
+                    "type": "Button",
+                    "id": "7b516a8d-541d-454f-966b-d26247463e75",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "GasGeben",
+                    "type": "Button",
+                    "id": "1409cb6f-b1dd-4fa6-9c18-37c5ce78bb04",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "Bremsen",
+                    "type": "Button",
+                    "id": "a69e2b19-d8bd-4744-abc0-a6f9dcc75ab8",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "1D Axis",
+                    "id": "1a7935fd-f986-4457-9c11-3f7d8e668d70",
+                    "path": "1DAxis",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Lenken",
+                    "isComposite": true,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "negative",
+                    "id": "99c447a0-ad19-4d0b-8fbb-a0b439153489",
+                    "path": "<Keyboard>/a",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Lenken",
+                    "isComposite": false,
+                    "isPartOfComposite": true
+                },
+                {
+                    "name": "positive",
+                    "id": "e67a83ef-3def-4742-96ee-a7d0cc67cb7c",
+                    "path": "<Keyboard>/d",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Lenken",
+                    "isComposite": false,
+                    "isPartOfComposite": true
+                },
+                {
+                    "name": "",
+                    "id": "f012077e-5dbd-4871-b195-d55b09615eec",
+                    "path": "<Keyboard>/w",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "GasGeben",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "e90b0495-e92d-4ed5-bc8e-0706c0355c5e",
+                    "path": "<Keyboard>/s",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Bremsen",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}

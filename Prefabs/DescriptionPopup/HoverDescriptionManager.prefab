@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &8070946711068461479
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 419667533733766453}
+  - component: {fileID: 113375478421926145}
+  m_Layer: 0
+  m_Name: HoverDescriptionManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &419667533733766453
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8070946711068461479}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 140.62685, y: 1.9031615, z: 174.5698}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &113375478421926145
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8070946711068461479}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a151467190562bd469a09e00e367eced, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  objectDescriptions:
+  - obj: {fileID: 0}
+    title: DTCO
+    description: "Ein DTCO (Digitaler Tachograph) ist ein Ger\xE4t, das in Nutzfahrzeugen
+      installiert wird, um die Lenk- und Ruhezeiten der Fahrer digital aufzuzeichnen.
+      Es hilft dabei, die Einhaltung der gesetzlichen Vorschriften zu \xFCberwachen
+      und die Verkehrssicherheit zu erh\xF6hen."
+  - obj: {fileID: 0}
+    title: Kombiinstrument
+    description: "Ein Kombiinstrument ist ein Anzeigeger\xE4t im Fahrzeug, das mehrere
+      Instrumente wie Tacho, Drehzahlmesser, Tankanzeige und Temperaturanzeige in
+      einem Geh\xE4use vereint. Es bietet dem Fahrer alle wichtigen Informationen
+      auf einen Blick."
+  - obj: {fileID: 0}
+    title: MUX
+    description: "Ein Multiplexer (MUX) ist ein digitaler Schaltkreis, das mehrere
+      Eingangssignale ausw\xE4hlt und an einen einzigen Ausgang weiterleitet. Die
+      Auswahl des Eingangssignals erfolgt \xFCber Steuerleitungen. Ein MUX erm\xF6glicht
+      es, mehrere Signale \xFCber eine gemeinsame Leitung zu \xFCbertragen, was die
+      Effizienz in Kommunikationssystemen erh\xF6ht."
+  - obj: {fileID: 0}
+    title: Radar
+    description: in Radar (Radio Detection and Ranging) ist ein System, das Radiowellen
+      verwendet, um Objekte zu erkennen und deren Entfernung, Geschwindigkeit und
+      andere Eigenschaften zu bestimmen.
+  - obj: {fileID: 0}
+    title: Multifunktionskamera
+    description: "Eine Multifunktionskamera ist ein fortschrittliches Kamerasystem,
+      das in Fahrzeugen zur Unterst\xFCtzung verschiedener Fahrerassistenzsysteme
+      eingesetzt wird. Sie kombiniert klassische Bildverarbeitungsalgorithmen mit
+      Methoden der k\xFCnstlichen Intelligenz, um eine sichere Umfelderkennung zu
+      gew\xE4hrleisten. ypische Anwendungen umfassen die Verkehrszeichenerkennung,
+      den Spurhalteassistenten und den dynamischen Fernlichtassistenten"
+  descriptionPanel: {fileID: 0}
+  objectText: {fileID: 0}
+  descriptionText: {fileID: 0}
+  controller: {fileID: 0}
+  hoverDelay: 1
+  panelSize: {x: 50, y: 50}
